@@ -315,7 +315,7 @@ var OpenPasswordTicketModal = tempest.ResponseModalData{
 				Type:        tempest.TEXT_INPUT_COMPONENT_TYPE,
 				CustomID:    "account-dates",
 				Style:       tempest.SHORT_TEXT_INPUT_STYLE,
-				Placeholder: "Last login:\nAccount creation:\n",
+				Placeholder: "Login date: <date>; Created: <date>",
 				Required:    false,
 				MaxLength:   200,
 			},
