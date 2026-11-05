@@ -285,13 +285,13 @@ var OpenPasswordTicketModal = tempest.ResponseModalData{
 	Components: []tempest.ModalComponent{
 		tempest.LabelComponent{
 			Type:        tempest.LABEL_COMPONENT_TYPE,
-			Label:       "Username",
+			Label:       "PokéRogue Username",
 			Description: "Please enter the username you need help with.",
 			Component: tempest.TextInputComponent{
 				Type:        tempest.TEXT_INPUT_COMPONENT_TYPE,
 				CustomID:    "username",
 				Style:       tempest.SHORT_TEXT_INPUT_STYLE,
-				Placeholder: "Username",
+				Placeholder: "PokéRogue Username",
 				Required:    true,
 				MaxLength:   200,
 			},
@@ -315,7 +315,7 @@ var OpenPasswordTicketModal = tempest.ResponseModalData{
 				Type:        tempest.TEXT_INPUT_COMPONENT_TYPE,
 				CustomID:    "account-dates",
 				Style:       tempest.SHORT_TEXT_INPUT_STYLE,
-				Placeholder: "Dates of account creation and last login",
+				Placeholder: "Last login:\nAccount creation:\n",
 				Required:    false,
 				MaxLength:   200,
 			},
@@ -456,7 +456,7 @@ func sendSupportTicketMessage(client *tempest.BaseClient, threadId tempest.Snowf
 					tempest.TextDisplayComponent{
 						Type: tempest.TEXT_DISPLAY_COMPONENT_TYPE,
 						Content: fmt.Sprintf("## Information submitted by the user\n\n"+
-							"### Username \n%s\n"+
+							"### PokéRogue Username \n%s\n"+
 							"### Dates\n%s\n"+
 							"### Additional Info\n%s\n"+
 							"### Screenshot Submitted\n",
