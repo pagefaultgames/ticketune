@@ -61,6 +61,7 @@ func main() {
 	client.RegisterCommand(commands.NewIssueCommand)
 	client.RegisterCommand(commands.UsernameScreenshotCommmand)
 	client.RegisterCommand(commands.SaveAccessCommmand)
+	client.RegisterCommand(commands.InfoMismatchCommand)
 	err = client.RegisterModal(commands.CreateIssueModalId, commands.HandleNewIssueModal)
 	if err != nil {
 		log.Fatal("failed to register new issue modal handler", err)
